@@ -1,44 +1,62 @@
-# 👋 Hi, I'm a Senior iOS Software Engineer
+# 👋 Hi, I'm Amr Abdelaal
 
-I’m a **Senior iOS Software Engineer** with over **12 years of experience** building high-performance, user-centric mobile applications. I specialise in **iOS development (Swift, SwiftUI)** and bring additional strength in **cross-platform development** using **Kotlin (Android)** and **Flutter**.  
+Senior Software Engineer with 14+ years of experience designing, building, and maintaining scalable mobile applications and software systems. My expertise spans native mobile development (iOS & Android), application architecture, API integration, performance optimization, and delivering products used by large user bases.
 
-My work spans startups, scale-ups, and enterprise environments—where I’ve consistently delivered scalable architectures, improved performance, and led technical initiatives that raise the bar for code quality and engineering excellence.
+I have worked across enterprise, fintech, retail, and media domains, contributing to high-impact products throughout the full software development lifecycle—from architecture and implementation to deployment and production support.
 
 ---
 
 ## 🚀 Core Expertise
-### 📱 Mobile Development
-- Deep expertise in **Swift**, **SwiftUI**, and modern iOS frameworks  
-- Experience delivering polished, complex features across multiple platforms  
-- Cross-platform development with **Kotlin** and **Flutter**
 
-### 🏗 Architecture & System Design
-- Scalable app architectures (MVVM, Clean Architecture, modularisation)  
-- Performance optimisation & memory management  
-- CI/CD pipelines, testing strategies, and automation
+### 📱 Mobile Engineering
+- iOS Development (Swift, SwiftUI, UIKit)
+- Android Development (Kotlin)
+- Flutter
+- Mobile Architecture (MVVM, Clean Architecture)
+- Performance Optimization & App Scalability
 
-### 🤝 Leadership & Collaboration
-- Leading technical initiatives and cross-functional efforts  
-- Mentoring developers and building a strong engineering culture  
-- Driving improvements in delivery speed, quality, and team processes
+### 🏗 Software Engineering
+- REST APIs & Backend Integration
+- System Design & Scalable Architectures
+- CI/CD Pipelines & Automation
+- Testing & Quality Engineering
+- Performance Monitoring & Troubleshooting
 
----
+### ☁️ Additional Technologies
+- Python (Foundational Knowledge)
+- Angular
+- SQL Databases
+- Git & DevOps Workflows
 
-## 🌱 What Drives Me
-I’m passionate about empowering teams to build better products—through thoughtful architecture, clean code, and a culture of continuous learning.  
-My growing focus is on **engineering management**, where I can combine technical depth with people leadership to help teams thrive.
-
----
-
-## 🎯 Open to Opportunities
-I’m currently looking for roles in **Germany** such as:
-
-- **Senior Mobile Engineer**  
-- **Lead Mobile Engineer**  
-- **Engineering Manager**
-
-I’m eager to join a team where I can contribute to product innovation, strengthen engineering practices, and support the growth of developers.
+### 🤝 Technical Leadership
+- Technical Mentoring
+- Cross-functional Collaboration
+- Architecture Reviews
+- Engineering Best Practices
+- Driving Delivery and Code Quality Improvements
 
 ---
 
-If you’d like an even more personalized version—more concise, more narrative, more technical, or tailored for GitHub versus LinkedIn—I can refine it further.
+## 🌱 Professional Focus
+
+I enjoy solving complex engineering challenges and building products that scale. My focus is on creating reliable, maintainable, and high-performing software while helping teams deliver value through strong engineering practices and collaboration.
+
+---
+
+## 🎯 Open To Opportunities
+
+Interested in opportunities including:
+
+- Senior Software Engineer
+- Senior Mobile Engineer
+- Lead Mobile Engineer
+- Mobile Architect
+- Staff Software Engineer
+
+Open to opportunities across Europe, the UAE, and remote-first teams.
+
+---
+
+## 📫 Let's Connect
+
+Feel free to connect with me on LinkedIn or explore my repositories and projects here on GitHub.
